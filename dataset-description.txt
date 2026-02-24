@@ -1,0 +1,23 @@
+This dataset is the result of a chemical analysis of wines grown in the same region in Italy but derived from three different cultivars. The analysis determined the quantities of 13 constituents found in each of the three types of wines.
+
+Dataset consists of 178 Italian wine samples. Each sample has 14 features: one is the cultivar's identifier, and the others are chemical attributes. The cultivar is a categorical variable that can take only 3 values: (Region) 1, (Region) 2, and (Region) 3. The chemical attributes are all numerical and continuous. This is a list of the 14 variables:
+
+Cultivar's Identifier:-
+
+Class Id
+
+The Attributes are:-
+
+* Alcohol
+Malic acid
+Ash
+Alcalinity of ash
+Magnesium
+Total phenols
+Flavanoids
+Nonflavanoid phenols
+Proanthocyanins
+Color intensity
+Hue
+OD280/OD315 of diluted wines
+Proline
